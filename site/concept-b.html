@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>郭家豪 · 作品优先</title><script>
+  // Set reload behaviour before the browser restores the old section.
+  const navigationEntry = performance.getEntriesByType('navigation')[0];
+  const isHomeReload = navigationEntry ? navigationEntry.type === 'reload' : performance.navigation?.type === 1;
+  if (isHomeReload) {
+    const previousRestoration = history.scrollRestoration;
+    history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+    document.documentElement.classList.add('reload-at-top');
+    window.addEventListener('pageshow', () => {
+      requestAnimationFrame(() => {
+        window.scrollTo({top: 0, behavior: 'instant'});
+        document.documentElement.classList.remove('reload-at-top');
+        history.scrollRestoration = previousRestoration;
+      });
+    }, {once: true});
+  }
+</script><link href="concepts.css" rel="stylesheet"><link rel="stylesheet" href="language.css"><script src="projects.js" defer></script><script src="projects-en.js" defer></script><script src="language.js" defer></script><script src="vendor/d3-force-bundle.js" defer></script><script src="concepts.js" defer></script></head>
+<body><a class="skip" href="#main">跳到内容</a><header><div class="wide nav"><a class="brand" href="#main">Jiahao Guo<span>.</span></a><nav aria-label="页面导航"><a href="#works">作品</a><a href="#graph">图谱</a><a href="#resume">简历</a><button type="button" id="language-switch" lang="en" aria-label="Switch to English">EN</button></nav></div></header>
+<main id="main"><section id="works" class="works"><div class="wide">
+<div class="work-heading"><div><h1 data-reveal-item>精选作品</h1></div><a class="text-link" data-reveal-item="next" href="index.html#index">查看项目索引 ↗</a></div>
+<div class="cards">
+<a class="card campus" data-p="2" href="index.html#p-2"><img class="campus-plan" src="assets/orbit-campus-2f.png" width="1500" height="1518" alt="校园二楼扫描平面图"><div class="card-text" data-reveal-item="next"><small>校园导航</small><h2>ORbit</h2></div><span class="action">查看项目 ↗</span></a>
+<a class="card cima" data-p="1" href="index.html#p-1"><div class="card-text" data-reveal-item="next"><small>儿童行为观察</small><h2>CIMA</h2></div>
+<div class="cima-art">
+<svg xmlns="http://www.w3.org/2000/svg" class="cima-cover" viewBox="-58 62 614 241" role="img" aria-label="CIMA，16至22秒原视频帧及对应标注">
+  <g transform="translate(448 70) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-22.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <g transform="translate(378 73) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-21.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <g transform="translate(308 76) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-20.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <g transform="translate(238 79) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-19.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <g transform="translate(168 82) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-18.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <g transform="translate(98 85) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-17.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <g transform="translate(28 88) skewY(10)">
+    <rect x="1" y="2" width="100" height="127" fill="#dee4df" rx="2" />
+    <rect width="100" height="127" rx="2" fill="#fff" stroke="#acb9b1" />
+    <svg x="3" y="3" width="94" height="121" overflow="hidden">
+      <image href="assets/cima/frame-16.jpg" width="94" height="121" preserveAspectRatio="xMidYMid slice" />
+    </svg>
+  </g>
+  <text x="78" y="248" text-anchor="middle" font-size="12" class="mono muted">16 秒</text>
+  <text x="148" y="248" text-anchor="middle" font-size="12" class="mono muted">17 秒</text>
+  <text x="218" y="248" text-anchor="middle" font-size="12" class="mono muted">18 秒</text>
+  <text x="288" y="248" text-anchor="middle" font-size="12" class="mono muted">19 秒</text>
+  <text x="358" y="248" text-anchor="middle" font-size="12" class="mono muted">20 秒</text>
+  <text x="428" y="248" text-anchor="middle" font-size="12" class="mono muted">21 秒</text>
+  <text x="498" y="248" text-anchor="middle" font-size="12" class="mono muted">22 秒</text>
+  <text x="-12" y="265" font-size="10" text-anchor="start" class="mono muted">Action</text>
+  <text x="78" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">hand_by_chin</text>
+  <text x="148" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">lips_apart</text>
+  <text x="218" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">hand_by_chin</text>
+  <text x="288" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">hands_apart</text>
+  <text x="358" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">hands_in</text>
+  <text x="428" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">hands_chest</text>
+  <text x="498" y="265" data-frame-label="" font-size="9.4" text-anchor="middle" class="mono">hand_across</text>
+  <text x="-12" y="294" font-size="10" text-anchor="start" class="mono muted">Behaviour</text>
+  <path d="M78 272v5H218v-6" fill="none" stroke="#709082" stroke-width="1.4" />
+  <text x="148.0" y="294" data-segment-label="" font-size="14" text-anchor="middle" class="mono">hand_near_face_episode</text>
+  <path d="M288 272v5H498v-6" fill="none" stroke="#709082" stroke-width="1.4" />
+  <text x="393.0" y="294" data-segment-label="" font-size="14" text-anchor="middle" class="mono">chest_level_hand_motion</text>
+</svg>
+</div><span class="action">查看项目 ↗</span></a>
+</div></div></section><section id="graph" class="graph">
+<div class="atlas-intro">
+<h2 data-reveal-item>项目图谱</h2>
+<p class="atlas-help" data-reveal-item="next">选择一个项目，探索它与其他作品的联系。</p>
+<ul class="atlas-key" data-reveal-item="last" aria-label="图谱颜色对应的项目方向"></ul>
+<a class="atlas-open" data-reveal-item="last" href="index.html#index"><span>查看项目索引</span><span aria-hidden="true">↗</span></a>
+</div><div class="sky"><svg id="sky" tabindex="0" role="group" aria-label="项目与方法的交互图谱"></svg></div>
+<output id="hint" class="sr-only" aria-live="polite"></output></section>
+<div class="last-screen">
+<section id="resume" class="resume-section" aria-labelledby="resume-heading">
+  <div class="wide resume-layout">
+    <div><h2 id="resume-heading" data-reveal-item>个人简历</h2><p class="resume-name" data-reveal-item="next">郭家豪 <span>Jiahao Guo</span></p></div>
+    <div class="resume-history">
+      <div data-reveal-item="next">
+      <h3>教育背景</h3>
+      <p><strong>西交利物浦大学</strong><br>人工智能与先进计算学院 · 数据科学与大数据技术本科</p>
+      <p class="resume-dates">2024.09 – 2028.06（预计）</p>
+      </div>
+      <div data-reveal-item="last">
+      <h3>实习经历</h3>
+      <p><strong>先峰时空</strong> · 票据 OCR 实习</p>
+      <p><strong>科沃斯</strong> · 机器人产品研究实习</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="wide"><span>Jiahao Guo / 郭家豪</span><a href="#main">回到顶部 ↑</a></footer></div></main></body></html>

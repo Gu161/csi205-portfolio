@@ -1,0 +1,21 @@
+#language-switch {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  padding: 8px 2px;
+  min-height: 40px;
+  min-width: 36px;
+  cursor: pointer;
+}
+#language-switch:hover { text-decoration: underline; text-underline-offset: 4px; }
+#language-switch:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+:lang(en) .resume-name span { display: none; }
+html[lang="en"] .flow li { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  html[lang="en"] .work-heading { flex-wrap: wrap; }
+  html[lang="en"] .nav nav { gap: 9px; }
+}
